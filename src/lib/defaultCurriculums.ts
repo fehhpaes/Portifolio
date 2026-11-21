@@ -97,10 +97,10 @@ export const defaultCurriculums: Record<string, ICurriculumData> = {
       },
     ],
     certifications: [
+      { name: 'Inglês B1 Intermediário', institution: 'EF SET', year: '2026' },
       { name: 'Design Patterns Básico e Front-End Básico', institution: 'Centro Paula Souza', year: '2025' },
       { name: 'Desenvolvedor Front-End', institution: 'Fatec Votorantim', year: '2025' },
       { name: 'Masterclass de Agilidade (Kanban/Scrum)', institution: 'Centro Paula Souza', year: '2024' },
-      { name: 'Inglês B1 Intermediário', institution: 'EF SET', year: '2024' },
     ],
     coreSkills: [
       'Next.js',
@@ -214,10 +214,10 @@ export const defaultCurriculums: Record<string, ICurriculumData> = {
       },
     ],
     certifications: [
+      { name: 'Inglês B1 Intermediário', institution: 'EF SET', year: '2026' },
       { name: 'Design Patterns Básico e Front-End Básico', institution: 'Centro Paula Souza', year: '2025' },
       { name: 'Desenvolvedor Front-End', institution: 'Fatec Votorantim', year: '2025' },
       { name: 'Masterclass de Agilidade (Kanban/Scrum)', institution: 'Centro Paula Souza', year: '2024' },
-      { name: 'Inglês B1 Intermediário', institution: 'EF SET', year: '2024' },
     ],
     coreSkills: [
       'Helpdesk N1 & N2',
@@ -325,10 +325,10 @@ export const defaultCurriculums: Record<string, ICurriculumData> = {
       },
     ],
     certifications: [
+      { name: 'Inglês B1 Intermediário', institution: 'EF SET', year: '2026' },
       { name: 'Design Patterns Básico e Front-End Básico', institution: 'Centro Paula Souza', year: '2025' },
       { name: 'Desenvolvedor Front-End', institution: 'Fatec Votorantim', year: '2025' },
       { name: 'Masterclass de Agilidade (Kanban/Scrum)', institution: 'Centro Paula Souza', year: '2024' },
-      { name: 'Inglês B1 Intermediário', institution: 'EF SET', year: '2024' },
     ],
     coreSkills: [
       'Comunicação Escrita e Verbal',

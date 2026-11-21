@@ -94,10 +94,10 @@ const seedData = [
       { institution: "Etec Fernando Prestes", course: "Técnico em Informática", statusOrYear: "Concluído (07/2013 - 12/2014)" }
     ],
     certifications: [
+      { name: "Inglês B1 Intermediário", institution: "EF SET", year: "2026" },
       { name: "Design Patterns Básico e Front-End Básico", institution: "Centro Paula Souza", year: "2025" },
       { name: "Desenvolvedor Front-End", institution: "Fatec Votorantim", year: "2025" },
-      { name: "Masterclass de Agilidade (Kanban/Scrum)", institution: "Centro Paula Souza", year: "2024" },
-      { name: "Inglês B1 Intermediário", institution: "EF SET", year: "2024" }
+      { name: "Masterclass de Agilidade (Kanban/Scrum)", institution: "Centro Paula Souza", year: "2024" }
     ],
     coreSkills: ["Next.js", "React", "React Native", "TypeScript", "Node.js", "Express", "Tailwind CSS", "MongoDB", "SQL", "Docker", "Git & CI/CD", "RESTful APIs"],
     languages: ["Português (Nativo)", "Inglês (B1 Intermediário)"]
@@ -155,10 +155,10 @@ const seedData = [
       { institution: "Etec Fernando Prestes", course: "Técnico em Informática", statusOrYear: "Concluído (07/2013 - 12/2014)" }
     ],
     certifications: [
+      { name: "Inglês B1 Intermediário", institution: "EF SET", year: "2026" },
       { name: "Design Patterns Básico e Front-End Básico", institution: "Centro Paula Souza", year: "2025" },
       { name: "Desenvolvedor Front-End", institution: "Fatec Votorantim", year: "2025" },
-      { name: "Masterclass de Agilidade (Kanban/Scrum)", institution: "Centro Paula Souza", year: "2024" },
-      { name: "Inglês B1 Intermediário", institution: "EF SET", year: "2024" }
+      { name: "Masterclass de Agilidade (Kanban/Scrum)", institution: "Centro Paula Souza", year: "2024" }
     ],
     coreSkills: ["Helpdesk N1 & N2", "Manutenção de Hardware", "Windows", "Redes de Computadores", "Rotinas de Backup", "Governança e Inventário de TI"],
     languages: ["Português (Nativo)", "Inglês (B1 Intermediário)"]
@@ -216,10 +216,10 @@ const seedData = [
       { institution: "Etec Fernando Prestes", course: "Técnico em Informática", statusOrYear: "Concluído (07/2013 - 12/2014)" }
     ],
     certifications: [
+      { name: "Inglês B1 Intermediário", institution: "EF SET", year: "2026" },
       { name: "Design Patterns Básico e Front-End Básico", institution: "Centro Paula Souza", year: "2025" },
       { name: "Desenvolvedor Front-End", institution: "Fatec Votorantim", year: "2025" },
-      { name: "Masterclass de Agilidade (Kanban/Scrum)", institution: "Centro Paula Souza", year: "2024" },
-      { name: "Inglês B1 Intermediário", institution: "EF SET", year: "2024" }
+      { name: "Masterclass de Agilidade (Kanban/Scrum)", institution: "Centro Paula Souza", year: "2024" }
     ],
     coreSkills: ["Comunicação Escrita e Verbal", "Rotinas Administrativas e Operacionais", "Organização e Controle de Documentos", "Governança", "Capacidade Analítica e Resolução de Problemas"],
     languages: ["Português (Nativo)", "Inglês (B1 Intermediário)"]

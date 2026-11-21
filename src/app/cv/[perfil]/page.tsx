@@ -9,6 +9,10 @@ import { Curriculum, ICurriculumData } from '@/models/Curriculum';
 import { defaultCurriculums } from '@/lib/defaultCurriculums';
 import PrintButton from '@/components/cv/PrintButton';
 
+// Força renderização dinâmica no servidor a cada requisição (sem cache)
+export const dynamic = 'force-dynamic';
+export const revalidate = 0;
+
 interface PageProps {
   params: Promise<{ perfil: string }>;
 }
