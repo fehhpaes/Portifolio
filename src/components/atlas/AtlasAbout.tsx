@@ -45,7 +45,7 @@ export const AtlasAbout: React.FC = () => {
               <span className="text-xs font-serif uppercase tracking-wider text-amber-900 block mb-1">01. Engenharia</span>
               <h4 className="font-serif text-base text-stone-900 font-medium">Backend & Nuvem</h4>
               <p className="text-xs text-stone-600 font-sans mt-0.5 leading-normal text-justify">
-                APIs RESTful, Docker, modelagem de dados e deploy de microsserviços.
+                APIs RESTful, modelagem de dados e deploy de microsserviços.
               </p>
             </div>
 

@@ -29,7 +29,7 @@ export default function BentoContact() {
         </div>
 
         <p className="text-xs text-neutral-300 mb-6 leading-relaxed text-justify">
-          Aberto a oportunidades CLT, projetos estratégicos, freelas e parcerias em tecnologia. Conecte-se comigo:
+          Aberto a oportunidades CLT em desenvolvimento de software e tecnologia. Conecte-se comigo:
         </p>
 
         {/* Buttons List */}

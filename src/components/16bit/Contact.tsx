@@ -19,7 +19,7 @@ export const Contact: React.FC = () => {
             Correio do Aventureiro
           </h2>
           <p className="text-slate-300 text-sm sm:text-base mt-2 max-w-xl mx-auto font-sans">
-            Despache uma missiva direta para novas alianças, propostas técnicas de engenharia de software e projetos corporativos.
+            Despache uma missiva direta para novas oportunidades CLT e desafios em engenharia de software.
           </p>
           <div className="w-24 h-1 bg-amber-500 mx-auto mt-3" />
         </div>
@@ -34,7 +34,7 @@ export const Contact: React.FC = () => {
                 <span>Canais da Taverna</span>
               </h3>
               <p className="text-slate-300 text-xs font-sans leading-relaxed mb-4 text-justify">
-                Comunicação rápida para contratação, projetos sob medida e parcerias em tecnologia.
+                Comunicação rápida para oportunidades CLT em desenvolvimento de software e tecnologia.
               </p>
 
               <div className="space-y-3">

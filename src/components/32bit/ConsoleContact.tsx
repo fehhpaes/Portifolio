@@ -122,7 +122,7 @@ export const ConsoleContact: React.FC = () => {
               </a>
 
               <div className="p-2.5 bg-[#050b1c] border border-blue-950 text-[11px] text-slate-300 font-sans text-center">
-                Base: {personal.location} • Disponibilidade Imediata para Contratação.
+                Base: {personal.location} • Disponibilidade Imediata para Contratação CLT.
               </div>
 
             </div>

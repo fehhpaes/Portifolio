@@ -24,7 +24,7 @@ export default function BentoStats() {
       icon: School,
       label: 'Academia & Formação',
       value: personal.education,
-      detail: 'História, Geografia & Desenv. Software Multiplataforma',
+      detail: 'Técnico em Informática, História, Geografia & Desenv. Software Multiplataforma',
       accent: 'from-emerald-500/20 to-teal-500/20 text-emerald-400',
     },
   ];

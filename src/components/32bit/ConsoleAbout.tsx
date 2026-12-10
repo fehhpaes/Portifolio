@@ -52,7 +52,7 @@ export const ConsoleAbout: React.FC = () => {
                 <h4 className="text-lg text-white font-bold drop-shadow-[1px_1px_0px_#000]">Backend & Nuvem</h4>
               </div>
               <p className="text-xs text-slate-300 font-sans text-justify">
-                APIs RESTful, Docker, modelagem de dados e deploy de microsserviços.
+                APIs RESTful, modelagem de dados e deploy de microsserviços.
               </p>
             </div>
 

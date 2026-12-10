@@ -125,7 +125,7 @@ export const Hero: React.FC = () => {
                 [ ITEM: REACT NATIVE & EXPO ]
               </span>
               <span className="px-3 py-1 bg-slate-950 border-2 border-red-600/70 text-red-300">
-                [ ITEM: DOCKER & NUVEM ]
+                [ ITEM: GIT & CI/CD ]
               </span>
             </div>
 

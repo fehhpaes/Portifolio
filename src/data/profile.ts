@@ -39,8 +39,8 @@ export const profileData: ProfileData = {
     location: 'Sorocaba, SP',
     languages: 'Inglês (B1 Intermediário)',
     education: 'Uniso, Uninter, Fatec & Etec',
-    status: 'Disponível para Contratação',
-    availability: 'Contratação CLT, PJ, Projetos & Freelas',
+    status: 'Disponível para Vagas CLT',
+    availability: 'Contratação CLT em desenvolvimento de software e tecnologia',
   },
   bio: {
     intro:
@@ -52,7 +52,7 @@ export const profileData: ProfileData = {
     storyNarrative:
       "Sou o Felipe, um desenvolvedor que gosta de entender o 'porquê' antes de construir o 'como'. Minha jornada na tecnologia tem um background um pouco diferente: vim de uma base sólida em Ciências Humanas, com licenciaturas em História (Uniso) e Geografia (Uninter). Essa trajetória me deu uma capacidade investigativa forte para entender o contexto real e as regras de negócio antes de escrever qualquer linha de código.",
     techFocus:
-      "No ecossistema de desenvolvimento, meu foco está em JavaScript e TypeScript, criando desde interfaces até APIs e automações. Utilizo inteligência artificial como uma ferramenta diária de 'pair-programming' para acelerar a codificação, o que me permite focar no que realmente importa: a arquitetura do software e a resolução do problema. Fora do código, mantenho o foco no aprimoramento do meu Inglês e, para descontrair, minha principal missão secundária é tirar novas músicas no violão e no cavaquinho.",
+      "No ecossistema de desenvolvimento, meu foco está em JavaScript e TypeScript, criando desde interfaces até APIs e automações. Utilizo inteligência artificial como uma ferramenta diária de 'pair-programming' para acelerar a codificação, o que me permite focar no que realmente importa: a arquitetura do software e a resolução do problema. Fora do código, mantenho o foco contínuo no aprimoramento do meu Inglês e em novos aprendizados.",
     aiWorkflow:
       'Utilizo Inteligência Artificial diariamente como ferramenta estratégica de pair programming — acelerando prototipagem, automação de testes, refatorações e documentação, sempre com rigor técnico e validação humana.',
   },
@@ -149,27 +149,24 @@ export const skillsData: SkillCategory[] = [
   },
   {
     id: 'devops',
-    title: 'DevOps & Cloud Infrastructure',
+    title: 'Workflow, Versionamento & Desktop',
     themeTitles: {
-      modern: 'DevOps & Cloud',
-      snes: 'DevOps & Cloud Runes',
-      desktop: 'Infraestrutura & DevOps',
-      console: 'Cloud Runes • DevOps & Infra',
-      atlas: 'DevOps & Infraestrutura em Nuvem',
+      modern: 'Workflow & Desktop',
+      snes: 'Workflow, Git & Desktop Runes',
+      desktop: 'Workflow, Versionamento & Desktop',
+      console: 'Workflow & Tools • Git & Desktop',
+      atlas: 'Workflow, Versionamento & Desktop',
     },
     themeCodes: {
-      snes: 'TREE.03 // CLOUD_TERRAIN',
+      snes: 'TREE.03 // WORKFLOW_TIER',
       desktop: 'MOD.03',
       console: 'MATERIA 03',
       atlas: 'TOMO III',
     },
-    description: 'Conteinerização, esteiras automatizadas de entrega, versionamento e servidores Linux.',
+    description: 'Esteiras automatizadas de entrega, versionamento de código e aplicações desktop.',
     skills: [
-      { name: 'Docker & Containers', level: 'Intermediário' },
-      { name: 'Linux (Ubuntu Server)', level: 'Intermediário' },
-      { name: 'CI/CD & GitHub Actions', level: 'Intermediário' },
-      { name: 'DigitalOcean Droplets', level: 'Intermediário' },
       { name: 'Git & Versionamento', level: 'Avançado' },
+      { name: 'CI/CD & GitHub Actions', level: 'Intermediário' },
       { name: 'Electron (Desktop Apps)', level: 'Intermediário' },
     ],
   },
@@ -244,11 +241,12 @@ export const projectsData: ProjectItem[] = [
       'Plataforma full-stack robusta desenhada para conectar organizações não governamentais (ONGs) e empresas parceiras, viabilizando captação de recursos, gestão de doações e parcerias estratégicas com alta escalabilidade.',
     technologies: [
       'Next.js',
+      'TypeScript',
       'Express',
       'MongoDB',
-      'Docker',
+      'REST API',
+      'Java',
       'GitHub Actions',
-      'DigitalOcean',
     ],
     repositories: [
       { label: 'Web', url: 'https://github.com/Onglink/Onglink_Frontend' },

@@ -19,7 +19,7 @@ export const AtlasContact: React.FC = () => {
             Correspondência & Contato
           </h2>
           <p className="font-serif italic text-stone-600 text-sm mt-1">
-            Para propostas técnicas, oportunidades corporativas e projetos de engenharia de software
+            Para propostas técnicas e oportunidades CLT em engenharia de software
           </p>
           <div className="w-16 h-px bg-amber-900/60 mx-auto mt-3" />
         </div>
@@ -122,7 +122,7 @@ export const AtlasContact: React.FC = () => {
               </a>
 
               <div className="p-3 bg-stone-50 border border-stone-200 text-[11px] text-stone-600 font-serif italic text-center">
-                Localidade: {personal.location} • Disponível para novas oportunidades de contratação e projetos.
+                Localidade: {personal.location} • Disponível para novas oportunidades CLT em desenvolvimento de software e tecnologia.
               </div>
 
             </div>

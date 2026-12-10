@@ -82,7 +82,7 @@ const seedData = [
       }
     ],
     projects: [
-      { title: "ONGLink", subtitle: "Plataforma Full-Stack", description: "Sistema desenvolvido em trabalho colaborativo para conectar empresas a ONGs, focando em captação de recursos. Arquitetura de ponta a ponta com deploy em contêineres e integração contínua (CI/CD).", technologies: ["Next.js", "TypeScript", "Express", "MongoDB", "Docker", "GitHub Actions"], order: 1 },
+      { title: "ONGLink", subtitle: "Plataforma Full-Stack", description: "Sistema desenvolvido em trabalho colaborativo para conectar empresas a ONGs, focando em captação de recursos. Arquitetura de ponta a ponta com integração contínua (CI/CD) e deploy em nuvem.", technologies: ["Next.js", "TypeScript", "Express", "MongoDB", "REST API", "Java", "GitHub Actions"], order: 1 },
       { title: "Temperato", subtitle: "Mobile & Web App", description: "Aplicativo assistente de culinária multiplataforma. Arquitetura desacoplada integrando aplicativo nativo de alta fidelidade visual com uma API RESTful e autenticação baseada em JWT.", technologies: ["React Native", "Expo", "TypeScript", "Node.js", "Express", "MongoDB"], order: 2 },
       { title: "SolicitaApan", subtitle: "Web App", description: "Sistema institucional para centralizar e gerenciar chamados de manutenção e suprimentos. Interface e API estruturadas com serviço de notificações automatizadas via Nodemailer.", technologies: ["React", "Next.js", "Node.js", "Express", "MongoDB"], order: 3 },
       { title: "Cinechapéu", subtitle: "Plataforma Web", description: "Gerenciamento de clube de cinema com integração à API do TMDB. Interfaces interativas complexas com drag and drop e deploy contínuo em arquitetura Serverless.", technologies: ["React", "TypeScript", "Tailwind CSS", "API REST", "Vercel"], order: 4 }
@@ -99,7 +99,7 @@ const seedData = [
       { name: "Desenvolvedor Front-End", institution: "Fatec Votorantim", year: "2025" },
       { name: "Masterclass de Agilidade (Kanban/Scrum)", institution: "Centro Paula Souza", year: "2024" }
     ],
-    coreSkills: ["Next.js", "React", "React Native", "TypeScript", "Node.js", "Express", "Tailwind CSS", "MongoDB", "SQL", "Docker", "Git & CI/CD", "RESTful APIs"],
+    coreSkills: ["Next.js", "React", "React Native", "TypeScript", "Node.js", "Express", "Tailwind CSS", "MongoDB", "SQL", "Git & CI/CD", "RESTful APIs"],
     languages: ["Português (Nativo)", "Inglês (B1 Intermediário)"]
   },
 
@@ -144,7 +144,7 @@ const seedData = [
     ],
     projects: [
       { title: "SolicitaApan", subtitle: "Sistema de Chamados (Helpdesk Interno)", description: "Ferramenta corporativa para fluxo de triagem, rastreamento de ordens de serviço e chamados técnicos, com disparo automatizado de notificações.", technologies: ["React", "Node.js", "Express", "Nodemailer"], order: 1 },
-      { title: "ONGLink", subtitle: "Plataforma Full-Stack", description: "Sistema desenvolvido para conectar ONGs a empresas parceiras, focando em captação de recursos e escalabilidade na nuvem.", technologies: ["Next.js", "Express", "MongoDB", "Docker"], order: 2 },
+      { title: "ONGLink", subtitle: "Plataforma Full-Stack", description: "Sistema desenvolvido para conectar ONGs a empresas parceiras, focando em captação de recursos e escalabilidade na nuvem.", technologies: ["Next.js", "TypeScript", "Express", "MongoDB", "REST API", "Java"], order: 2 },
       { title: "Temperato", subtitle: "Mobile & Web App", description: "Plataforma de gerenciamento de receitas com arquitetura voltada para separação de responsabilidades e criação de API dedicada.", technologies: ["React Native", "TypeScript", "Tailwind CSS", "Node.js"], order: 3 },
       { title: "Cinechapéu", subtitle: "Web App", description: "Aplicação interativa para exploração de catálogo de filmes com integração a API REST externa para busca de títulos em tempo real.", technologies: ["React", "Tailwind CSS", "API REST"], order: 4 }
     ],
@@ -205,7 +205,7 @@ const seedData = [
     ],
     projects: [
       { title: "SolicitaApan", subtitle: "Sistema de Chamados (Helpdesk Interno)", description: "Ferramenta corporativa para fluxo de triagem, rastreamento de ordens de serviço e chamados técnicos, com disparo automatizado de notificações.", technologies: ["React", "Node.js", "Express", "Nodemailer"], order: 1 },
-      { title: "ONGLink", subtitle: "Plataforma Full-Stack", description: "Sistema desenvolvido para conectar ONGs a empresas parceiras, focando em captação de recursos e escalabilidade na nuvem.", technologies: ["Next.js", "Express", "MongoDB", "Docker"], order: 2 },
+      { title: "ONGLink", subtitle: "Plataforma Full-Stack", description: "Sistema desenvolvido para conectar ONGs a empresas parceiras, focando em captação de recursos e escalabilidade na nuvem.", technologies: ["Next.js", "TypeScript", "Express", "MongoDB", "REST API", "Java"], order: 2 },
       { title: "Temperato", subtitle: "Mobile & Web App", description: "Plataforma de gerenciamento de receitas com arquitetura voltada para separação de responsabilidades e criação de API dedicada.", technologies: ["React Native", "TypeScript", "Tailwind CSS", "Node.js"], order: 3 },
       { title: "Cinechapéu", subtitle: "Web App", description: "Aplicação interativa para exploração de catálogo de filmes com integração a API REST externa para busca de títulos em tempo real.", technologies: ["React", "Tailwind CSS", "API REST"], order: 4 }
     ],

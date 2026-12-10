@@ -70,7 +70,7 @@ export const About: React.FC = () => {
                 </div>
               </div>
               <p className="text-slate-300 text-sm font-sans leading-relaxed text-justify">
-                APIs RESTful, Docker, bancos relacionais e conteinerização escalável.
+                APIs RESTful, bancos relacionais, NoSQL e arquitetura escalável.
               </p>
             </div>
 

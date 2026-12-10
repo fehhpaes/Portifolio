@@ -45,8 +45,8 @@ export const defaultCurriculums: Record<string, ICurriculumData> = {
         title: 'ONGLink',
         subtitle: 'Plataforma Full-Stack',
         description:
-          'Sistema desenvolvido em trabalho colaborativo para conectar empresas a ONGs, focando em captação de recursos. Arquitetura de ponta a ponta com deploy em contêineres e integração contínua (CI/CD).',
-        technologies: ['Next.js', 'TypeScript', 'Express', 'MongoDB', 'Docker', 'GitHub Actions'],
+          'Sistema desenvolvido em trabalho colaborativo para conectar empresas a ONGs, focando em captação de recursos. Arquitetura de ponta a ponta com integração contínua (CI/CD) e deploy em nuvem.',
+        technologies: ['Next.js', 'TypeScript', 'Express', 'MongoDB', 'REST API', 'Java', 'GitHub Actions'],
         order: 1,
       },
       {
@@ -112,7 +112,6 @@ export const defaultCurriculums: Record<string, ICurriculumData> = {
       'Tailwind CSS',
       'MongoDB',
       'SQL',
-      'Docker',
       'Git & CI/CD',
       'RESTful APIs',
     ],
@@ -171,7 +170,7 @@ export const defaultCurriculums: Record<string, ICurriculumData> = {
         subtitle: 'Plataforma Full-Stack',
         description:
           'Sistema desenvolvido para conectar ONGs a empresas parceiras, focando em captação de recursos e escalabilidade na nuvem.',
-        technologies: ['Next.js', 'Express', 'MongoDB', 'Docker'],
+        technologies: ['Next.js', 'TypeScript', 'Express', 'MongoDB', 'REST API', 'Java'],
         order: 2,
       },
       {
@@ -282,7 +281,7 @@ export const defaultCurriculums: Record<string, ICurriculumData> = {
         subtitle: 'Plataforma Full-Stack',
         description:
           'Sistema desenvolvido para conectar ONGs a empresas parceiras, focando em captação de recursos e escalabilidade na nuvem.',
-        technologies: ['Next.js', 'Express', 'MongoDB', 'Docker'],
+        technologies: ['Next.js', 'TypeScript', 'Express', 'MongoDB', 'REST API', 'Java'],
         order: 2,
       },
       {
